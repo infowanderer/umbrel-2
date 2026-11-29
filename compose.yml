@@ -1,15 +1,15 @@
 services:
   umbrel:
     image: dockurr/umbrel
-    container_name: umbrel
+    container_name: umbrel-2
     pid: host
     privileged: true
     ports:
-      - 80:80
-      - 443:443
-      - 2000:2000
+      - 28888:80
+      - 24433:443
+      - 22000:2000
     volumes:
-      - ./umbrel:/data
+      - ./umbrel-2:/data
       - /var/run/docker.sock:/var/run/docker.sock
     restart: always
     stop_grace_period: 1m
