@@ -2,6 +2,8 @@ services:
   umbrel:
     image: dockurr/umbrel
     container_name: umbrel-2
+    security_opt:
+      - label=disable
     pid: host
     privileged: true
     ports:
